@@ -1,17 +1,56 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import Button from './components/Button';
 
 function App() {
-  const [count, setCount] = useState(0)
+  const handleClick = () => {
+    console.log('Button clicked');
+  };
 
   return (
-    <>
-     <h2>System Design LLD</h2>   
-    </>
-  )
+    <div
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '20px',
+        padding: '40px',
+      }}
+    >
+      <Button onClick={handleClick}>
+        Primary Button
+      </Button>
+
+      <Button variant="secondary">
+        Secondary Button
+      </Button>
+
+      <Button variant="danger">
+        Delete
+      </Button>
+
+      <Button variant="ghost">
+        Ghost Button
+      </Button>
+
+      <Button size="small">
+        Small
+      </Button>
+
+      <Button size="large">
+        Large
+      </Button>
+
+      <Button disabled>
+        Disabled
+      </Button>
+
+      <Button loading>
+        Saving
+      </Button>
+
+      <Button fullWidth>
+        Full Width
+      </Button>
+    </div>
+  );
 }
 
-export default App
+export default App;
