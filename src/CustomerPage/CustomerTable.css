@@ -1,0 +1,114 @@
+.customer-table-wrapper {
+  width: 100%;
+  margin-top: 24px;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.customer-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  font-family: inherit;
+  font-size: 14px;
+  color: #334155;
+}
+
+/* Header */
+.customer-table thead {
+  background: #f8fafc;
+}
+
+.customer-table th {
+  padding: 16px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Rows */
+.customer-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  white-space: nowrap;
+}
+
+.customer-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.customer-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.customer-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Customer name */
+.customer-table__name {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.customer-table__id {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* Status */
+.customer-table__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 5px 10px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  border-radius: 999px;
+}
+
+.customer-table__status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+/* Active */
+.customer-table__status--active {
+  color: #15803d;
+  background: #f0fdf4;
+}
+
+.customer-table__status--active .customer-table__status-dot {
+  background: #22c55e;
+}
+
+/* Inactive */
+.customer-table__status--inactive {
+  color: #b45309;
+  background: #fffbeb;
+}
+
+.customer-table__status--inactive .customer-table__status-dot {
+  background: #f59e0b;
+}
+
+.customer-table__summary { 
+    margin: 16px 0 0;
+    padding: 0 4px;
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+ }
