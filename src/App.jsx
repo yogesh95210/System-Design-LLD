@@ -1,15 +1,12 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
 import './App.css'
+import Autocomplete from './component'
 
+const data= ["Apple","Kiwi","Mango","Grapes"]
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
+   return (
     <>
-     <h2>System Design LLD</h2>   
+     <h2>System Design LLD</h2> 
+       <Autocomplete data={data} onSelect= {(value)=>{console.log("user Selected",value)}}/>
     </>
   )
 }
